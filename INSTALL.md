@@ -1,6 +1,6 @@
 # Installation
 
-Installing RottenV Requires some knowledge, first,
+Installing RottenV is rather simple, few things are needed for it to start:
 
 ## Prerequisites
 
