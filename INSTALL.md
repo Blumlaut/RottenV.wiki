@@ -1,7 +1,6 @@
 # Installation
 
 Installing RottenV Requires some knowledge, first,
-## Requirements
 
 ## Prerequisites
 
