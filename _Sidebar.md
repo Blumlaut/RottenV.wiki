@@ -1,5 +1,5 @@
 ### Wiki
 
 - [Installation](INSTALL)
-     - [Configuration](CONFIG)
-         - [Anticheat](ANTICHEAT)
+- [Configuration](CONFIG)
+    - [Anticheat](ANTICHEAT)
