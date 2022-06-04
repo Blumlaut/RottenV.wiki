@@ -4,7 +4,7 @@ Installing RottenV is rather simple, few things are needed for it to start:
 
 ## Prerequisites
 
-- [ghmattimysql](https://github.com/GHMatti/ghmattimysql)
+- [oxmysql](https://github.com/overextended/oxmysql)
 - [pogresbar](https://github.com/SWRP-PUBLIC/pogressBar)
 - A MySQL Server
 - Onesync Legacy (Free)
