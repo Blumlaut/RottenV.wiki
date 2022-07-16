@@ -13,4 +13,4 @@ Installing RottenV is rather simple, few things are needed for it to start:
 - EasyAdmin & Antichese Anticheat
 
 
-Create a database in MySQL and import the SQL file, then configure these in ghmattimysql, RottenV will automatically establish a connection with ghmattimysql.
+Create a database in MySQL and import the SQL file, then configure these in oxmysql, RottenV will automatically establish a connection with ghmattimysql.
